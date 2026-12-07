@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon Chill</title>
+<style>
+body {
+  background: #172238;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+h1 { color: #ffdc36; }
+button {
+  background: #ffcc22;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 8px;
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+<h1>⚡ POKÉMON CHILL ⚡</h1>
+<h2>¡Comienza tu aventura!</h2>
+<p>Elegí tu Pokémon inicial:</p>
+<button onclick="elegir('Bulbasaur')">🌱 Bulbasaur</button>
+<button onclick="elegir('Charmander')">🔥 Charmander</button>
+<button onclick="elegir('Squirtle')">💧 Squirtle</button>
+<h2 id="resultado"></h2>
+<script>
+function elegir(nombre) {
+ document.getElementById("resultado").innerText =
+ "¡Elegiste a " + nombre + "! ¡Tu aventura comienza!";
+}
+</script>
+</body>
+</html>
